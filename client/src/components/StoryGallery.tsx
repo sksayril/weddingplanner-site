@@ -1,4 +1,8 @@
 import { motion } from "framer-motion";
+import story1 from "@/assets/images/story_1.jpg";
+import story2 from "@/assets/images/story_2.jpg";
+import story3 from "@/assets/images/story_3.jpg";
+import story4 from "@/assets/images/story_4.jpg";
 
 export default function StoryGallery() {
   return (
@@ -25,7 +29,7 @@ export default function StoryGallery() {
             className="md:col-span-2 md:row-span-2 relative group overflow-hidden"
           >
             <img 
-              src="/src/assets/images/story_1.jpg" 
+              src={story1} 
               alt="Royal Wedding Ceremony" 
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
             />
@@ -41,7 +45,7 @@ export default function StoryGallery() {
             className="md:col-span-2 relative group overflow-hidden"
           >
             <img 
-              src="/src/assets/images/story_2.jpg" 
+              src={story2} 
               alt="Wedding Details" 
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
             />
@@ -57,7 +61,7 @@ export default function StoryGallery() {
             className="relative group overflow-hidden"
           >
             <img 
-              src="/src/assets/images/story_3.jpg" 
+              src={story3} 
               alt="Wedding Moments" 
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
             />
@@ -73,7 +77,7 @@ export default function StoryGallery() {
             className="relative group overflow-hidden"
           >
             <img 
-              src="/src/assets/images/story_4.jpg" 
+              src={story4} 
               alt="Wedding Ceremony" 
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
             />

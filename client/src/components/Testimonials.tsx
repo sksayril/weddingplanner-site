@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import story5 from "@/assets/images/story_5.jpg";
 
 export default function Testimonials() {
   return (
@@ -15,7 +16,7 @@ export default function Testimonials() {
         >
           <div className="aspect-[4/5] overflow-hidden relative">
             <img 
-              src="/src/assets/images/story_5.jpg" 
+              src={story5} 
               alt="Happy Couple" 
               className="w-full h-full object-cover"
             />

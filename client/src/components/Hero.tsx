@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import heroImage from "@/assets/images/hero.jpg";
 
 export default function Hero() {
   return (
@@ -11,7 +12,7 @@ export default function Hero() {
           initial={{ scale: 1.1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          src="/src/assets/images/hero.jpg"
+          src={heroImage}
           alt="Elegant wedding couple"
           className="w-full h-full object-cover object-center"
         />

@@ -1,24 +1,28 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import blog1 from "@/assets/images/blog-1.jpg";
+import blog2 from "@/assets/images/blog-2.jpg";
+import blog3 from "@/assets/images/blog-3.jpg";
+import aboutImage from "@/assets/images/about.jpg";
 
 const news = [
   {
     id: 1,
     title: "The Significance of Varmala in Indian Weddings",
     date: "14 May 2024",
-    image: "/src/assets/images/blog-1.jpg",
+    image: blog1,
   },
   {
     id: 2,
     title: "Choosing Your Heirloom Bridal Jewelry",
     date: "10 May 2024",
-    image: "/src/assets/images/blog-2.jpg",
+    image: blog2,
   },
   {
     id: 3,
     title: "Luxury Mithai: Reimagining Wedding Favors",
     date: "05 May 2024",
-    image: "/src/assets/images/blog-3.jpg",
+    image: blog3,
   },
 ];
 
@@ -47,7 +51,7 @@ export default function LatestNews() {
           >
             <div className="overflow-hidden mb-6 aspect-video">
               <img 
-                src="/src/assets/images/about.jpg" 
+                src={aboutImage} 
                 alt="Photography importance" 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />

@@ -1,35 +1,41 @@
 import { motion } from "framer-motion";
+import serviceDress from "@/assets/images/service-dress.jpg";
+import serviceMakeup from "@/assets/images/service-makeup.jpg";
+import servicePhoto from "@/assets/images/service-photo.jpg";
+import serviceCatering from "@/assets/images/service-catering.jpg";
+import serviceDecor from "@/assets/images/service-decor.jpg";
+import servicePlan from "@/assets/images/service-plan.jpg";
 
 const services = [
   {
     id: 1,
     title: "Royal Bridal Couture",
-    image: "/src/assets/images/service-dress.jpg",
+    image: serviceDress,
   },
   {
     id: 2,
     title: "Mehendi & Artistry",
-    image: "/src/assets/images/service-makeup.jpg",
+    image: serviceMakeup,
   },
   {
     id: 3,
     title: "Baraat & Procession",
-    image: "/src/assets/images/service-photo.jpg",
+    image: servicePhoto,
   },
   {
     id: 4,
     title: "Royal Wazwan & Catering",
-    image: "/src/assets/images/service-catering.jpg",
+    image: serviceCatering,
   },
   {
     id: 5,
     title: "Mandap & Floral Decor",
-    image: "/src/assets/images/service-decor.jpg",
+    image: serviceDecor,
   },
   {
     id: 6,
     title: "Haldi & Ritual Planning",
-    image: "/src/assets/images/service-plan.jpg",
+    image: servicePlan,
   },
 ];
 
